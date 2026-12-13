@@ -340,7 +340,6 @@ const MusicKeyboardInput = {
             // is recorded as one, as it is from the computer keyboard.
             const CHORDWINDOW = 100;
             let lastStartTime = null;
-            const chordReleasedIds = new Set();
 
             this._refreshNoteToKeyMap();
 
